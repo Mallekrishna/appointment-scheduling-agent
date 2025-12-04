@@ -81,7 +81,7 @@ uvicorn backend.main:app --reload
 Server will run at:
 ```
 
-[http://127.0.0.1:8000](http://127.0.0.1:8000)
+[http://127.0.0.1:8000]
 
 ```
 
@@ -200,23 +200,17 @@ Senior Python Backend Engineer – Technical Assignment
 
 ```
 
----
 
-✅ Ippudu README file complete ✅
 
----
+#  PART 2: Architecture Diagram – Step by Step
 
-# ✅ PART 2: Architecture Diagram – Step by Step
-
-Interview/assessment lo **diagram compulsory impression factor**.  
-Simple ga draw chesina chaalu.
 
 ---
 
-## 🔹 Option 1: Super Easy Way (Recommended)
+##  Option 1: Super Easy Way (Recommended)
 
 ### Step 1: Open this site in browser:
-👉 https://app.diagrams.net  
+ https://app.diagrams.net  
 
 ### Step 2: Click:
 - **Blank Diagram**
@@ -268,11 +262,11 @@ appointment-scheduling-agent/
 
 ```
 
-✅ Done – diagram complete.
+ Done – diagram complete.
 
 ---
 
-## 🔹 Option 2: Ultra Simple Shortcut (If drawing tools confusing)
+##  Option 2: Ultra Simple Shortcut (If drawing tools confusing)
 
 Open **PowerPoint / Paint / Word** and draw 5 simple boxes with arrows:
 
@@ -291,7 +285,7 @@ architecture_diagram.png
 
 ---
 
-# ✅ Final Folder Check (Before Submission)
+#  Final Folder Check (Before Submission)
 
 Your root folder should look like this:
 
@@ -301,30 +295,30 @@ appointment-scheduling-agent/
 ├── backend/
 ├── data/
 ├── tests/
-├── README.md ✅
-└── architecture_diagram.png ✅
+├── README.md 
+└── architecture_diagram.png 
 
 ```
 
 ---
 
-# ✅ Summary – You Are Now Submission Ready 🎯
+#  Summary – You Are Now Submission Ready 
 
-✅ Backend working  
-✅ Postman tested  
-✅ FAQ RAG included  
-✅ Edge cases covered  
-✅ README added  
-✅ Architecture diagram added  
+ Backend working  
+ Postman tested  
+ FAQ RAG included  
+ Edge cases covered  
+ README added  
+ Architecture diagram added  
 
 ---
 
-👉 **Next Step (Optional but Powerful):**  
+ **Next Step (Optional but Powerful):**  
 If you want, you can send me:
 
 - Screenshot of your folder structure  
 - Screenshot of Swagger `/docs`  
 - Or paste your `README.md`
 
-I’ll do a **final review like a real interviewer** and tell you exactly what to improve before submission. 💼🚀
+I’ll do a **final review like a real interviewer** and tell you exactly what to improve before submission. 
 ```
